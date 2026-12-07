@@ -1,7 +1,7 @@
 
 from flask import Flask
 
-app = Flask(__name__)
+app = Flask(Naveen)
 
 @app.route('/')
 def home():
